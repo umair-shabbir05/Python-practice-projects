@@ -1,0 +1,16 @@
+{
+    "123": {
+        "Name": "Umair Shabbir",
+        "Semester": 3,
+        "Department": "AI",
+        "GPA": 3.2,
+        "Added": "2026-12-26"
+    },
+    "456": {
+        "Name": "Uzair Shabbir",
+        "Semester": 1,
+        "Department": "Cyber Security",
+        "GPA": 3.2,
+        "Added": "2026-12-26"
+    }
+}

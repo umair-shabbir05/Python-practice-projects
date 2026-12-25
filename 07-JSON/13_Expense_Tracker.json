@@ -1,0 +1,12 @@
+{
+    "1": {
+        "date": "2026-12-26",
+        "category": "Laundry",
+        "paisa": 1000000
+    },
+    "2": {
+        "date": "2026-12-26",
+        "category": "School fee",
+        "paisa": 5000000
+    }
+}
